@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-alpha.2",
-  "notes": "FFmpeg is now inside BCUT, so nothing else needs installing. The download is smaller, and exported videos no longer carry the place and date your phone filmed them.\n\n‏FFmpeg נמצא עכשיו בתוך BCUT, ולא צריך להתקין שום דבר נוסף. ההורדה קטנה יותר, וסרטונים מיוצאים כבר לא נושאים איתם את המקום והתאריך שבהם הטלפון צילם אותם.",
-  "pub_date": "2026-12-23T07:01:08.707Z",
+  "version": "0.1.0-beta.1",
+  "notes": "BCUT, made again from scratch. A new look that takes its colours from your film, 185 effects, 105 transitions, words that move letter by letter, figures cut out of their background, cutting on the beat, speed curves, 98 sounds, and an export that shows the film as it will come out. Your films open as they were, and from now on they save themselves.\n\n‏BCUT נבנתה מחדש, מאפס. עיצוב חדש שלוקח את הצבעים מהסרטון שלכם, 185 אפקטים, 105 מעברים, כתב שזז אות אחרי אות, גזירת דמויות מהרקע, חיתוך לפי הקצב, מהירות שמשתנה באמצע, 98 צלילים, וייצוא שמראה איך הסרטון ייצא. הסרטונים שלכם נפתחים כמו שהיו, ומעכשיו הם נשמרים לבד.",
+  "pub_date": "2026-12-23T21:50:01.995Z",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-alpha.2.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1ZlQ1lLenhvdi8vaERtTldFQThpT2N0SDZ3Q2dLRFkvbzFjNGNXb0JXM0M3S0wvSkJEY2d4cHR1blc2RFhmRU9zUkxuK0dpamw2M0JPWnJ6Ulgvc0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA5MjM4CWZpbGU6QkNVVC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wLWFscGhhLjIKQTlHT1oveG1UNnJtWEJqcDNZSUt5cTgzMktjbk16Z1kzNDhoMFloZmY2amQvUVpGcHNZRE5oelExai9xbW5ISXB0RUg1N0M0ZUpyVE9IaE5IY1RtQlE9PQo="
+      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.1.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2FHQU50WURqeTBSZWkzZEh1VkpIZnZOL0tSeGloK2ZQK2N5VEZhb1RBN2craGI4aldiZDQ5MVBNVEdtQUx0UkdyRWU1ZXNVbmpraTFuK2JzNzZQeGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYyMTA3CWZpbGU6QkNVVC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wLWJldGEuMQpkR050ODBqcFlGbHIrRkwxK09oSWdFK2lSZlplYlF1WS9ZTE5aaG1leWVGM2M3QlFkditzTzdQUTB6emtrNWdYbHlVT2tvODloenFSUmR6LzRQQ21Edz09Cg=="
     }
   }
 }

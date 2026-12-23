@@ -1,1 +1,2 @@
 fff45130eafaed539d5f9c746ec58ae16cf353b89cc257036a272eb04592a3f7  linux/BCUT-0.1.0-alpha.2.AppImage
+f853184c483fc33f1a72fb819fe89d5471bf31f8781a4b5b1d89746e5487e783  linux/BCUT-0.1.0-beta.1.AppImage
