@@ -1,11 +1,15 @@
 {
   "version": "0.1.0-beta.1",
   "notes": "BCUT, made again from scratch. A new look that takes its colours from your film, 185 effects, 105 transitions, words that move letter by letter, figures cut out of their background, cutting on the beat, speed curves, 98 sounds, and an export that shows the film as it will come out. Your films open as they were, and from now on they save themselves.\n\n‏BCUT נבנתה מחדש, מאפס. עיצוב חדש שלוקח את הצבעים מהסרטון שלכם, 185 אפקטים, 105 מעברים, כתב שזז אות אחרי אות, גזירת דמויות מהרקע, חיתוך לפי הקצב, מהירות שמשתנה באמצע, 98 צלילים, וייצוא שמראה איך הסרטון ייצא. הסרטונים שלכם נפתחים כמו שהיו, ומעכשיו הם נשמרים לבד.",
-  "pub_date": "2026-12-23T21:50:01.995Z",
+  "pub_date": "2026-12-23T22:21:03.279Z",
   "platforms": {
     "linux-x86_64": {
       "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.1.AppImage",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2FHQU50WURqeTBSZWkzZEh1VkpIZnZOL0tSeGloK2ZQK2N5VEZhb1RBN2craGI4aldiZDQ5MVBNVEdtQUx0UkdyRWU1ZXNVbmpraTFuK2JzNzZQeGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYyMTA3CWZpbGU6QkNVVC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wLWJldGEuMQpkR050ODBqcFlGbHIrRkwxK09oSWdFK2lSZlplYlF1WS9ZTE5aaG1leWVGM2M3QlFkditzTzdQUTB6emtrNWdYbHlVT2tvODloenFSUmR6LzRQQ21Edz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/windows/BCUT-0.1.0-beta.1-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1FsaUYwb1U2K1ZzMDdjeS9ZS3ZDblhDcVJ2Sk9nK2hiemJ4c3lBUk9pTW56TVROVlVkOXhGbEEyUEcyWUtNT0t4VStGalBuWHJGY1FSdlhINGd4L1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY0MzU4CWZpbGU6QkNVVC0wLjEuMC1iZXRhLjEtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS4xCkxxM0NDejY4Tjl0M3dMeVBrSnJNMTc4c0pHUjVkYUw5cyswMkpPcXpOT25HcVdSZVdzT0JCczAzY3ZzUDlYWlQ5RGwvZDVuQWZIczhpcFdYajdyOURBPT0K"
     }
   }
 }

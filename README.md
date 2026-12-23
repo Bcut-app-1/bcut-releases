@@ -6,6 +6,7 @@ installed copies read; the source code is developed elsewhere.
 | | |
 | --- | --- |
 | Linux | [**Download BCUT 0.1.0-beta.1**](linux/BCUT-0.1.0-beta.1.AppImage?raw=true) (101 MB) |
+| Windows 10 and 11 | [**Download BCUT 0.1.0-beta.1**](windows/BCUT-0.1.0-beta.1-setup.exe?raw=true) (40 MB) |
 
 > **Beta.** BCUT is young, so expect a rough edge here and there. Every copy updates
 > itself: it checks for a new version when it starts and every few hours, downloads it in
@@ -29,6 +30,13 @@ sudo pacman -S --needed fuse3
 ```
 
 On Ubuntu and Debian: `sudo apt install fuse3`.
+
+## Windows 10 and 11
+
+1. Download the file above and open it. If the browser asks whether to keep it, keep it.
+2. Windows may show a blue window, because it does not know the maker yet: press **More info**
+   and then **Run anyway**. (The certificate that takes this window away costs money every year.)
+3. Press **Install**. BCUT opens by itself, and its sign stands on the desktop. FFmpeg is inside.
 
 ## Checking a download
 
@@ -60,6 +68,7 @@ the finer way of cutting a figure out of a film.
 | | |
 | --- | --- |
 | לינוקס | [**הורדת BCUT 0.1.0-beta.1**](linux/BCUT-0.1.0-beta.1.AppImage?raw=true) (101 מ״ב) |
+| Windows 10 ו־11 | [**הורדת BCUT 0.1.0-beta.1**](windows/BCUT-0.1.0-beta.1-setup.exe?raw=true) (40 מ״ב) |
 
 > **בטא.** ‏BCUT צעירה, ולכן פה ושם עוד יכולה להיות תקלה. כל עותק מתעדכן לבד: הוא בודק
 > אם יש גרסה חדשה כשהוא נפתח וכל כמה שעות, מוריד אותה ברקע, בודק את החתימה שלה ומתקין
@@ -80,6 +89,14 @@ sudo pacman -S --needed fuse3
 ```
 
 ב־Ubuntu וב־Debian: `sudo apt install fuse3`.
+
+## Windows 10 ו־11
+
+1. מורידים את הקובץ שלמעלה ופותחים אותו. אם הדפדפן שואל אם לשמור אותו, בוחרים לשמור.
+2. ייתכן ש־Windows יראה חלון כחול, כי הוא עוד לא מכיר את מי שהכין את התוכנה: לוחצים על
+   **More info** (״מידע נוסף״) ואז על **Run anyway** (״הפעל בכל זאת״). האישור שמעלים את החלון
+   הזה עולה כסף כל שנה.
+3. לוחצים על **התקנה**. ‏BCUT נפתח לבד, והסמל שלו נמצא על שולחן העבודה. ‏FFmpeg כבר בפנים.
 
 ## תוכנות חופשיות שבפנים
 
