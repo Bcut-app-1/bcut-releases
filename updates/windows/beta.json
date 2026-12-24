@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.2",
-  "notes": "A tour for the first time: it shows every place and every tool while a small film comes together, and it can be left at any moment (it waits in the guides). From now on updates are small: BCUT fetches only what has changed.\n\n‏סיור להתחלה: הוא מראה כל מקום וכל כלי תוך כדי שבונים יחד סרטון קטן, ואפשר לצאת ממנו בכל רגע (הוא מחכה במדריכים). ומעכשיו העדכונים קטנים: BCUT מורידה רק את מה שהשתנה.",
-  "pub_date": "2026-12-24T01:11:37.875Z",
+  "version": "0.1.0-beta.3",
+  "notes": "61 templates: finished films for short videos, YouTube, games, family, trips, music, sport and business. Drop your own files on them and see them in all of them at once, change the words, and one press makes a film that can be edited in every detail.\n\n61 תבניות: סרטונים מוכנים לרשתות, ליוטיוב, לגיימינג, למשפחה, לטיולים, למוזיקה, לספורט ולעסקים. גוררים אליהן קבצים שלכם ורואים אותם בכולן בבת אחת, משנים את המילים, ולחיצה אחת הופכת את התבנית לסרטון שאפשר לערוך בו הכול.",
+  "pub_date": "2026-12-24T02:35:47.236Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/windows/BCUT-0.1.0-beta.2-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1dyY0hvcFp3bVRUL09Td3F5UHB1Vy9CekNXUUdZWUMzMldxV1ozb0MzRUI2akwxb0lRQ0lDWjV4emRPTkNTNE1UZjN0Yzg5cUxpTnpDYmZxRWhOeXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc0MDg2CWZpbGU6QkNVVC0wLjEuMC1iZXRhLjItc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS4yClVYSWUvMjFyY3d3VThqWjlxWlRYY3Vyb0l0TUlzMEw5VlA0dkZRR0RLd3lKaHQ2WWl4NTc3SmtsemlmK3BzNUYvcTRkTU5VUzJGNndZN295ZDdSOUNBPT0K"
+      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/windows/BCUT-0.1.0-beta.3-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2Z5UFdjYVlOWkJua0MvcE9JTTV4cEpBb01qaTdhQ24vUmRrVkJZOHVXa1FWbXBmdGxldWREamVVbFNkNGxzWUc4R3Zob2JDaTNGdThHZDRBb3dhaHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4MzgwCWZpbGU6QkNVVC0wLjEuMC1iZXRhLjMtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS4zCjZEYlVLOVp1aWNCOHZUTWd0bFkxRDFEYlFYazQ1OWZQUU5ZMVNQWGIyTjJ1SHhjVHp0MFMzUld6bVptVm5XNmV1YnhoQ2E3bmpvZGZoazJaSml2bkNRPT0K"
     }
   }
 }

@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.2",
-  "notes": "A tour for the first time: it shows every place and every tool while a small film comes together, and it can be left at any moment (it waits in the guides). From now on updates are small: BCUT fetches only what has changed.\n\n‏סיור להתחלה: הוא מראה כל מקום וכל כלי תוך כדי שבונים יחד סרטון קטן, ואפשר לצאת ממנו בכל רגע (הוא מחכה במדריכים). ומעכשיו העדכונים קטנים: BCUT מורידה רק את מה שהשתנה.",
-  "pub_date": "2026-12-24T01:11:37.160Z",
+  "version": "0.1.0-beta.3",
+  "notes": "61 templates: finished films for short videos, YouTube, games, family, trips, music, sport and business. Drop your own files on them and see them in all of them at once, change the words, and one press makes a film that can be edited in every detail.\n\n61 תבניות: סרטונים מוכנים לרשתות, ליוטיוב, לגיימינג, למשפחה, לטיולים, למוזיקה, לספורט ולעסקים. גוררים אליהן קבצים שלכם ורואים אותם בכולן בבת אחת, משנים את המילים, ולחיצה אחת הופכת את התבנית לסרטון שאפשר לערוך בו הכול.",
+  "pub_date": "2026-12-24T02:35:43.068Z",
   "platforms": {
     "linux-x86_64": {
       "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2UxQWxRQi81RWY4SXBGbmtERjI4OC8rNzhlYkk1R2l1VHI0OXlSdnl2S2R3YWhCeVY3bTNERXJkUWNqNm50TE9PdDhEM0hVcjU0ckJxZy84MEJoQVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyOTczCWZpbGU6QkNVVC5vcGVuLkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4yCnl5SmozcVJUcjIwdk4zd0JDeG52SnUvbml6eGxFano4bnBkV2htZlFCUUNFckh3TGlqd0pCNi9zSUxsdXBGZzJGYnJ6VU1qREhFeitVaVM2UTAyN0J3PT0K",
-      "sha256": "9274d83d4c5e08897e9c03dd916eb38ca5058a864049daf2eb8523e6f55f8653",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1JyR05LdWFZSm9TeGUwSmtUc2I2MVJKdXdXTXVhNnJIMWo0bUxSM29JZjFKM0xraXFjbUtZV2Z6eXNJUDNNVlJYd0JzT0dOTnhxcmVhd0pYS3QydWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc3ODk3CWZpbGU6QkNVVC5vcGVuLkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4zCldId3NSUUhXNFNmckZpTzdFVC9hL09yMzkxWStPcmRrVElwckcrb2w3NUM1WFZrdFZOVXlVQjVvcFV5aytUeFQwd1dPa1VQeU0rRkVWdnBZRW9aY0JBPT0K",
+      "sha256": "79d20c74b0c1ea1eb2b31574e2216908dfec2af6a51897bbfdb4b19c76544e11",
       "whole": {
         "version": "0.1.0-beta.2",
         "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
@@ -21,6 +21,14 @@
           "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/BCUT-0.1.0-beta.2-9274d83d.step",
           "size": 15587,
           "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1JrS01xZVcrTmgySTZLdFNqd202bWh4RWFrTDQ5UkpFVUt0ZTdjYVlTcmlzT3gwc01pQ2oxLzc5bWRaSW1mQjJaWFVHVnliTWpFUUVna3dPV3dzUlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc0Njk2CWZpbGU6QkNVVC0wLjEuMC1iZXRhLjItOTI3NGQ4M2Quc3RlcAl2ZXJzaW9uOjAuMS4wLWJldGEuMgpaelZTNUJnQVNQQmtsbHBwdnF3MGIrMXlZTzBLakkyMzhDOXFxcmRoUjFNcERRMm9CcVNuazVMMDVvZUh1UDEvRUxnMjB3Y2thSHEvSE4wRklVQlpDdz09Cg=="
+        },
+        {
+          "from": "9274d83d4c5e08897e9c03dd916eb38ca5058a864049daf2eb8523e6f55f8653",
+          "to": "79d20c74b0c1ea1eb2b31574e2216908dfec2af6a51897bbfdb4b19c76544e11",
+          "version": "0.1.0-beta.3",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/BCUT-0.1.0-beta.2-to-0.1.0-beta.3-79d20c74.step",
+          "size": 3322155,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2ZzbHBHeFkxK3JYTCtGLzdwazk0c0U1Rm9udGFWcHd1dHVQWWJTa3V1WGpwczNvQjVEeS9DSE5CZm8zckEyVjRYKzRzYlR5eEFjTUZKQzlyWU5KUHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5NzQyCWZpbGU6QkNVVC0wLjEuMC1iZXRhLjItdG8tMC4xLjAtYmV0YS4zLTc5ZDIwYzc0LnN0ZXAJdmVyc2lvbjowLjEuMC1iZXRhLjMKREd0OTdDbENJLysxdko0QUlGbU9wM3UvODlUQS9vSmI4dlpVai9xNDRIN3p1YkxKc01TWm5GVCtiaFFsVXcxSXN1ZTE1YVlnUVRVdWUwaFBUQnJKRFE9PQo="
         }
       ]
     }
