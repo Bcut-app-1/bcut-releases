@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.3",
-  "notes": "61 templates: finished films for short videos, YouTube, games, family, trips, music, sport and business. Drop your own files on them and see them in all of them at once, change the words, and one press makes a film that can be edited in every detail.\n\n61 תבניות: סרטונים מוכנים לרשתות, ליוטיוב, לגיימינג, למשפחה, לטיולים, למוזיקה, לספורט ולעסקים. גוררים אליהן קבצים שלכם ורואים אותם בכולן בבת אחת, משנים את המילים, ולחיצה אחת הופכת את התבנית לסרטון שאפשר לערוך בו הכול.",
-  "pub_date": "2026-12-24T02:35:43.068Z",
+  "version": "0.1.0-beta.4",
+  "notes": "Automatic captions in fourteen languages, made on your own computer. Recording your voice over the film, and a clear voice out of a noisy one. Quick tools and a whole film in one press. Templates of your own, with your own song. A place for the look of BCUT, a steady picture, covers, chapters, and a last check before a film goes out.\n\nכתוביות אוטומטיות ב־14 שפות, והכול נשאר במחשב. הקלטת קול מעל הסרטון, וקול נקי מתוך הקלטה רועשת. כלים מהירים, וסרט שלם בלחיצה אחת. תבניות משלכם, עם שיר משלכם. עמוד שלם לעיצוב של BCUT, תמונה יציבה, תמונות שער, פרקים, ובדיקה אחרונה לפני שהסרטון יוצא.",
+  "pub_date": "2026-12-24T07:34:33.620Z",
   "platforms": {
     "linux-x86_64": {
       "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1JyR05LdWFZSm9TeGUwSmtUc2I2MVJKdXdXTXVhNnJIMWo0bUxSM29JZjFKM0xraXFjbUtZV2Z6eXNJUDNNVlJYd0JzT0dOTnhxcmVhd0pYS3QydWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc3ODk3CWZpbGU6QkNVVC5vcGVuLkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4zCldId3NSUUhXNFNmckZpTzdFVC9hL09yMzkxWStPcmRrVElwckcrb2w3NUM1WFZrdFZOVXlVQjVvcFV5aytUeFQwd1dPa1VQeU0rRkVWdnBZRW9aY0JBPT0K",
-      "sha256": "79d20c74b0c1ea1eb2b31574e2216908dfec2af6a51897bbfdb4b19c76544e11",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1RidTdSOWJucWZKb2MwSWZad0xZWGRtaDBmWmxPWkFyMGZKSlFLOHp6QUtBRk4xTG1Tb2ZqY0x6dzl2WVRyRzQ5dlVDeEJ6SVF0dmdQV2hnODFkYmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk2ODIwCWZpbGU6QkNVVC5vcGVuLkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS40ClVXVDljU05kcEZLajU4TU41NHZROEU3dVpIK29xaG9tYUg4TElGL295bVo4cFJPR0pxVzBWTkVncHRnSHRkVnMrb01PdWczcWw5SmxIYWRYYXdkNUR3PT0K",
+      "sha256": "3ca7bf395d3ae07e07f3a4e0d775dc0fac0688d980443486fa5a5373127c3dc6",
       "whole": {
         "version": "0.1.0-beta.2",
         "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
@@ -29,6 +29,14 @@
           "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/BCUT-0.1.0-beta.2-to-0.1.0-beta.3-79d20c74.step",
           "size": 3322155,
           "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2ZzbHBHeFkxK3JYTCtGLzdwazk0c0U1Rm9udGFWcHd1dHVQWWJTa3V1WGpwczNvQjVEeS9DSE5CZm8zckEyVjRYKzRzYlR5eEFjTUZKQzlyWU5KUHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5NzQyCWZpbGU6QkNVVC0wLjEuMC1iZXRhLjItdG8tMC4xLjAtYmV0YS4zLTc5ZDIwYzc0LnN0ZXAJdmVyc2lvbjowLjEuMC1iZXRhLjMKREd0OTdDbENJLysxdko0QUlGbU9wM3UvODlUQS9vSmI4dlpVai9xNDRIN3p1YkxKc01TWm5GVCtiaFFsVXcxSXN1ZTE1YVlnUVRVdWUwaFBUQnJKRFE9PQo="
+        },
+        {
+          "from": "79d20c74b0c1ea1eb2b31574e2216908dfec2af6a51897bbfdb4b19c76544e11",
+          "to": "3ca7bf395d3ae07e07f3a4e0d775dc0fac0688d980443486fa5a5373127c3dc6",
+          "version": "0.1.0-beta.4",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/BCUT-0.1.0-beta.3-to-0.1.0-beta.4-3ca7bf39.step",
+          "size": 3941305,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1Q0bnJ3YjFEZldLTmlBbGRSOU5qZkN3Vlg0MWY5T3Z0UWVuYWNpRXZQMUFjUjIyYzZWZTVnNWJWRzBXZFpnNFFPSEZsdERMc2F3eUNpRUZXT1pQNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk3NjcyCWZpbGU6QkNVVC0wLjEuMC1iZXRhLjMtdG8tMC4xLjAtYmV0YS40LTNjYTdiZjM5LnN0ZXAJdmVyc2lvbjowLjEuMC1iZXRhLjQKRmNxdHl5QmVEOXh6MnphL1VGQVVFMlJEeHdlcWdycVpwTHBaclBGT2xMcHRjb3RpQWJHWE92YzY5cCt1RFRaN3hEOVpvUVJ4VmZoZW55NEN0YmRzQ0E9PQo="
         }
       ]
     }
