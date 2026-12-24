@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.3",
-  "notes": "61 templates: finished films for short videos, YouTube, games, family, trips, music, sport and business. Drop your own files on them and see them in all of them at once, change the words, and one press makes a film that can be edited in every detail.\n\n61 תבניות: סרטונים מוכנים לרשתות, ליוטיוב, לגיימינג, למשפחה, לטיולים, למוזיקה, לספורט ולעסקים. גוררים אליהן קבצים שלכם ורואים אותם בכולן בבת אחת, משנים את המילים, ולחיצה אחת הופכת את התבנית לסרטון שאפשר לערוך בו הכול.",
-  "pub_date": "2026-12-24T02:35:47.289Z",
+  "version": "0.1.0-beta.4",
+  "notes": "Automatic captions in fourteen languages, made on your own computer. Recording your voice over the film, and a clear voice out of a noisy one. Quick tools and a whole film in one press. Templates of your own, with your own song. A place for the look of BCUT, a steady picture, covers, chapters, and a last check before a film goes out.\n\nכתוביות אוטומטיות ב־14 שפות, והכול נשאר במחשב. הקלטת קול מעל הסרטון, וקול נקי מתוך הקלטה רועשת. כלים מהירים, וסרט שלם בלחיצה אחת. תבניות משלכם, עם שיר משלכם. עמוד שלם לעיצוב של BCUT, תמונה יציבה, תמונות שער, פרקים, ובדיקה אחרונה לפני שהסרטון יוצא.",
+  "pub_date": "2026-12-24T07:46:36.876Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/windows/BCUT-0.1.0-beta.3-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2Z5UFdjYVlOWkJua0MvcE9JTTV4cEpBb01qaTdhQ24vUmRrVkJZOHVXa1FWbXBmdGxldWREamVVbFNkNGxzWUc4R3Zob2JDaTNGdThHZDRBb3dhaHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4MzgwCWZpbGU6QkNVVC0wLjEuMC1iZXRhLjMtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS4zCjZEYlVLOVp1aWNCOHZUTWd0bFkxRDFEYlFYazQ1OWZQUU5ZMVNQWGIyTjJ1SHhjVHp0MFMzUld6bVptVm5XNmV1YnhoQ2E3bmpvZGZoazJaSml2bkNRPT0K"
+      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/windows/BCUT-0.1.0-beta.4-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1ZNbjNMV2N4c1ZvRUxQaWxlYlU4NGxaRDJqZlVGQm9UcllXbGxDUFdPNnJjRHkvNGpLVEJna2wwU1MyeExyNTBHclp4azhDTS9Ob0VXaWRUWUwzbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk4MjI2CWZpbGU6QkNVVC0wLjEuMC1iZXRhLjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS40CnVWbGJUTVdhZUEyeG9VM1Z1aWRYUFNRUEczbUc0NElkWlJHeG1UazJGeHkzMjh5K2JlMFJRbFowTjdVQk1EMXJ2T2tGQkVWOUpaODVINFQ3ZVhvQkNBPT0K"
     }
   }
 }
