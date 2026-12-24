@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0-beta.2",
+  "notes": "A tour for the first time: it shows every place and every tool while a small film comes together, and it can be left at any moment (it waits in the guides). From now on updates are small: BCUT fetches only what has changed.\n\n‏סיור להתחלה: הוא מראה כל מקום וכל כלי תוך כדי שבונים יחד סרטון קטן, ואפשר לצאת ממנו בכל רגע (הוא מחכה במדריכים). ומעכשיו העדכונים קטנים: BCUT מורידה רק את מה שהשתנה.",
+  "pub_date": "2026-12-24T01:11:37.160Z",
+  "platforms": {
+    "linux-x86_64": {
+      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2UxQWxRQi81RWY4SXBGbmtERjI4OC8rNzhlYkk1R2l1VHI0OXlSdnl2S2R3YWhCeVY3bTNERXJkUWNqNm50TE9PdDhEM0hVcjU0ckJxZy84MEJoQVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyOTczCWZpbGU6QkNVVC5vcGVuLkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4yCnl5SmozcVJUcjIwdk4zd0JDeG52SnUvbml6eGxFano4bnBkV2htZlFCUUNFckh3TGlqd0pCNi9zSUxsdXBGZzJGYnJ6VU1qREhFeitVaVM2UTAyN0J3PT0K",
+      "sha256": "9274d83d4c5e08897e9c03dd916eb38ca5058a864049daf2eb8523e6f55f8653",
+      "whole": {
+        "version": "0.1.0-beta.2",
+        "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
+        "size": 102095352,
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1cycDBCZ21TZU9KcTB0NEFoazc3NUxWSXRGcnBvQ1FjQjllclVMaEMrNzVTZ2RGcTJ0VEE2MFczLzFobEV2b2UzalcwbUIzSnFDMFNwMVJrc3dpMFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyODEwCWZpbGU6QkNVVC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wLWJldGEuMgpKa0prSWVueDJ3MnhoOW5JTURwL0U3WXVrYVhlZmV6SzBGK1ZVL3NYeitQZFhFU3RQTlBHVHpDd3VSaVhERHRxZWJvMmdQbjNHTTVVaHVJRmRSeHNCUT09Cg=="
+      },
+      "steps": [
+        {
+          "from": "c4c6d885c2b2926dc6f2c2e0590f2a0a8bb21bcb32a7b9d0f766149cfc3d1ba0",
+          "to": "9274d83d4c5e08897e9c03dd916eb38ca5058a864049daf2eb8523e6f55f8653",
+          "version": "0.1.0-beta.2",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/BCUT-0.1.0-beta.2-9274d83d.step",
+          "size": 15587,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1JrS01xZVcrTmgySTZLdFNqd202bWh4RWFrTDQ5UkpFVUt0ZTdjYVlTcmlzT3gwc01pQ2oxLzc5bWRaSW1mQjJaWFVHVnliTWpFUUVna3dPV3dzUlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc0Njk2CWZpbGU6QkNVVC0wLjEuMC1iZXRhLjItOTI3NGQ4M2Quc3RlcAl2ZXJzaW9uOjAuMS4wLWJldGEuMgpaelZTNUJnQVNQQmtsbHBwdnF3MGIrMXlZTzBLakkyMzhDOXFxcmRoUjFNcERRMm9CcVNuazVMMDVvZUh1UDEvRUxnMjB3Y2thSHEvSE4wRklVQlpDdz09Cg=="
+        }
+      ]
+    }
+  }
+}

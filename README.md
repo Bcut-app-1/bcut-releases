@@ -5,8 +5,8 @@ installed copies read; the source code is developed elsewhere.
 
 | | |
 | --- | --- |
-| Linux | [**Download BCUT 0.1.0-beta.1**](linux/BCUT-0.1.0-beta.1.AppImage?raw=true) (101 MB) |
-| Windows 10 and 11 | [**Download BCUT 0.1.0-beta.1**](windows/BCUT-0.1.0-beta.1-setup.exe?raw=true) (40 MB) |
+| Linux | [**Download BCUT 0.1.0-beta.2**](linux/BCUT-0.1.0-beta.2.AppImage?raw=true) (102 MB) |
+| Windows 10 and 11 | [**Download BCUT 0.1.0-beta.2**](windows/BCUT-0.1.0-beta.2-setup.exe?raw=true) (40 MB) |
 
 > **Beta.** BCUT is young, so expect a rough edge here and there. Every copy updates
 > itself: it checks for a new version when it starts and every few hours, downloads it in
@@ -50,7 +50,7 @@ each under its own licence. The Linux file lists every one of them with a link t
 source code in `usr/share/doc/bcut/SOURCES.md`. To read it:
 
 ```bash
-./BCUT-0.1.0-beta.1.AppImage --appimage-extract usr/share/doc/bcut
+./BCUT-0.1.0-beta.2.AppImage --appimage-extract usr/share/doc/bcut
 ```
 
 `models/` holds EdgeTAM (Meta, Apache-2.0), unchanged: BCUT fetches it when somebody asks for
@@ -67,8 +67,8 @@ the finer way of cutting a figure out of a film.
 
 | | |
 | --- | --- |
-| לינוקס | [**הורדת BCUT 0.1.0-beta.1**](linux/BCUT-0.1.0-beta.1.AppImage?raw=true) (101 מ״ב) |
-| Windows 10 ו־11 | [**הורדת BCUT 0.1.0-beta.1**](windows/BCUT-0.1.0-beta.1-setup.exe?raw=true) (40 מ״ב) |
+| לינוקס | [**הורדת BCUT 0.1.0-beta.2**](linux/BCUT-0.1.0-beta.2.AppImage?raw=true) (102 מ״ב) |
+| Windows 10 ו־11 | [**הורדת BCUT 0.1.0-beta.2**](windows/BCUT-0.1.0-beta.2-setup.exe?raw=true) (40 מ״ב) |
 
 > **בטא.** ‏BCUT צעירה, ולכן פה ושם עוד יכולה להיות תקלה. כל עותק מתעדכן לבד: הוא בודק
 > אם יש גרסה חדשה כשהוא נפתח וכל כמה שעות, מוריד אותה ברקע, בודק את החתימה שלה ומתקין

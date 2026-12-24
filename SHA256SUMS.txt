@@ -1,3 +1,4 @@
-fff45130eafaed539d5f9c746ec58ae16cf353b89cc257036a272eb04592a3f7  linux/BCUT-0.1.0-alpha.2.AppImage
 f853184c483fc33f1a72fb819fe89d5471bf31f8781a4b5b1d89746e5487e783  linux/BCUT-0.1.0-beta.1.AppImage
+c4c6d885c2b2926dc6f2c2e0590f2a0a8bb21bcb32a7b9d0f766149cfc3d1ba0  linux/BCUT-0.1.0-beta.2.AppImage
 963bf87491729d2de75e6a8306884e74f1eea0d7b1be9a3956669098eeff1420  windows/BCUT-0.1.0-beta.1-setup.exe
+a282580575dd7b674483e06873581b15b9796e66dc8ce8a9788e9fc5d9a311e9  windows/BCUT-0.1.0-beta.2-setup.exe
