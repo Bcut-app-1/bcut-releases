@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.4",
-  "notes": "Automatic captions in fourteen languages, made on your own computer. Recording your voice over the film, and a clear voice out of a noisy one. Quick tools and a whole film in one press. Templates of your own, with your own song. A place for the look of BCUT, a steady picture, covers, chapters, and a last check before a film goes out.\n\nכתוביות אוטומטיות ב־14 שפות, והכול נשאר במחשב. הקלטת קול מעל הסרטון, וקול נקי מתוך הקלטה רועשת. כלים מהירים, וסרט שלם בלחיצה אחת. תבניות משלכם, עם שיר משלכם. עמוד שלם לעיצוב של BCUT, תמונה יציבה, תמונות שער, פרקים, ובדיקה אחרונה לפני שהסרטון יוצא.",
-  "pub_date": "2026-12-24T07:34:33.628Z",
+  "version": "0.1.0-beta.5",
+  "notes": "Kontracut is the new name of BCUT, and this is its second chapter. Every screen is new: black, white and grey, with your film as the light in it. 38 whole songs by real musicians are free for your films, 51 new templates are cut to them, and you can play an edit to the music with your own hands. Slow motion gets real pictures of its own, and the search does what you write into it. Films come from the phone without a cable, titles and sounds stay with their shots, faces can be hidden, and everything draws in a much lighter way. Your films, settings and files stay where they are.\n\n‏Kontracut הוא השם החדש של BCUT, וזה הפרק השני שלו. כל המסכים חדשים: שחור, לבן ואפור, והסרטון שלכם הוא האור שבהם. 38 שירים שלמים של מוזיקאים אמיתיים חופשיים לסרטונים, 51 תבניות חדשות חתוכות לפיהם, ואפשר לנגן את העריכה בעצמכם לפי השיר. הילוך איטי מקבל תמונות אמיתיות משלו, והחיפוש עושה מה שכותבים בו. סרטונים מגיעים מהטלפון בלי כבל, כותרות וצלילים נשארים עם הקליפ שלהם, אפשר להסתיר פנים, והכול מצויר בדרך הרבה יותר קלה. הסרטונים, ההגדרות והקבצים שלכם נשארים במקום.",
+  "pub_date": "2026-12-30T07:17:37.261Z",
   "platforms": {
     "linux-x86_64": {
       "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1RidTdSOWJucWZKb2MwSWZad0xZWGRtaDBmWmxPWkFyMGZKSlFLOHp6QUtBRk4xTG1Tb2ZqY0x6dzl2WVRyRzQ5dlVDeEJ6SVF0dmdQV2hnODFkYmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk2ODIwCWZpbGU6QkNVVC5vcGVuLkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS40ClVXVDljU05kcEZLajU4TU41NHZROEU3dVpIK29xaG9tYUg4TElGL295bVo4cFJPR0pxVzBWTkVncHRnSHRkVnMrb01PdWczcWw5SmxIYWRYYXdkNUR3PT0K",
-      "sha256": "3ca7bf395d3ae07e07f3a4e0d775dc0fac0688d980443486fa5a5373127c3dc6",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2UxdTdZTkZHOW1pTHRCU3MrbENqVkpydFpUajRiRWphMFkrODc3SSt1aXdFb2tRYzVlQSs3Wmh4QjBMMFo1QWRFMWNVbXQ4MjNiY3RJbXdFY0lpM0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE0NDkzCWZpbGU6S29udHJhY3V0Lm9wZW4uQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjUKYVBYOWdxMUFCNGNhN3NYeWtyTkNwMFFxcTk2NE42U1gzYmZoQmRiUFovdExqUHpMYVNXNGRrQ09ycTU4SUlTOVJsUmNhWHVPYU1CbHNwbGVyendTQlE9PQo=",
+      "sha256": "00445493f6b256680b6475280ed2cc05ef41dfa0cac2b6236e14fad4e45d03f5",
       "whole": {
         "version": "0.1.0-beta.2",
         "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
@@ -37,6 +37,22 @@
           "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/BCUT-0.1.0-beta.3-to-0.1.0-beta.4-3ca7bf39.step",
           "size": 3941305,
           "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1Q0bnJ3YjFEZldLTmlBbGRSOU5qZkN3Vlg0MWY5T3Z0UWVuYWNpRXZQMUFjUjIyYzZWZTVnNWJWRzBXZFpnNFFPSEZsdERMc2F3eUNpRUZXT1pQNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk3NjcyCWZpbGU6QkNVVC0wLjEuMC1iZXRhLjMtdG8tMC4xLjAtYmV0YS40LTNjYTdiZjM5LnN0ZXAJdmVyc2lvbjowLjEuMC1iZXRhLjQKRmNxdHl5QmVEOXh6MnphL1VGQVVFMlJEeHdlcWdycVpwTHBaclBGT2xMcHRjb3RpQWJHWE92YzY5cCt1RFRaN3hEOVpvUVJ4VmZoZW55NEN0YmRzQ0E9PQo="
+        },
+        {
+          "from": "3ca7bf395d3ae07e07f3a4e0d775dc0fac0688d980443486fa5a5373127c3dc6",
+          "to": "00445493f6b256680b6475280ed2cc05ef41dfa0cac2b6236e14fad4e45d03f5",
+          "version": "0.1.0-beta.5",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.4-to-0.1.0-beta.5-00445493.step",
+          "size": 14797680,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1p5cGRTejltWU0xeklwUmNQNkYra3hsRVBOYlpnaTF3Sm5TTlBTa3gwekJtNDZkYUFaNEpPSk1RQTZBY3dBSTBSYmFvcmQrMFR3VEVoVFRHT0VhWFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE1MDM0CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNC10by0wLjEuMC1iZXRhLjUtMDA0NDU0OTMuc3RlcAl2ZXJzaW9uOjAuMS4wLWJldGEuNQpKVE1mN2hRWFdsRy9KZmRvOEhyYVhnSFdMeHRXWGVmVGhaUlNwQ2RzZWxJaUQrN3BvQWp2UEVtakF5eGVmNW5Nck43L0hHNEdmNXFubWFzcGJnaXNEQT09Cg=="
+        },
+        {
+          "from": "01caf80b83acf90498c018644504daffac2123c9e9b83586d3a8cf7912c93853",
+          "to": "00445493f6b256680b6475280ed2cc05ef41dfa0cac2b6236e14fad4e45d03f5",
+          "version": "0.1.0-beta.5",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.5-00445493.step",
+          "size": 9650,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2FKY2M2OCs1cHNCNER6NEw2UVU3YUQxcXpGTG1ZNnozb09GMGl5RklXcEVhVVozYXVWMUlFeEI2RVZWNi9jQ2RGQXM3T3dGNS91RjlsWHp1VkttOWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE1MDU2CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNS0wMDQ0NTQ5My5zdGVwCXZlcnNpb246MC4xLjAtYmV0YS41CnlwV2hWS1VLYVRibHJ6VVJXWGpXTFk4TWZjMzBGRFF2QWlQdUhhYzRlemNkcTBnTHBzTG9pYUNrcC81TTZPblRuN0JMWnRJSVZsVU0zNmhNYlRMZkRBPT0K"
         }
       ]
     }

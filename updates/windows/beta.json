@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.4",
-  "notes": "Automatic captions in fourteen languages, made on your own computer. Recording your voice over the film, and a clear voice out of a noisy one. Quick tools and a whole film in one press. Templates of your own, with your own song. A place for the look of BCUT, a steady picture, covers, chapters, and a last check before a film goes out.\n\nכתוביות אוטומטיות ב־14 שפות, והכול נשאר במחשב. הקלטת קול מעל הסרטון, וקול נקי מתוך הקלטה רועשת. כלים מהירים, וסרט שלם בלחיצה אחת. תבניות משלכם, עם שיר משלכם. עמוד שלם לעיצוב של BCUT, תמונה יציבה, תמונות שער, פרקים, ובדיקה אחרונה לפני שהסרטון יוצא.",
-  "pub_date": "2026-12-24T07:46:36.816Z",
+  "version": "0.1.0-beta.5",
+  "notes": "Kontracut is the new name of BCUT, and this is its second chapter. Every screen is new: black, white and grey, with your film as the light in it. 38 whole songs by real musicians are free for your films, 51 new templates are cut to them, and you can play an edit to the music with your own hands. Slow motion gets real pictures of its own, and the search does what you write into it. Films come from the phone without a cable, titles and sounds stay with their shots, faces can be hidden, and everything draws in a much lighter way. Your films, settings and files stay where they are.\n\n‏Kontracut הוא השם החדש של BCUT, וזה הפרק השני שלו. כל המסכים חדשים: שחור, לבן ואפור, והסרטון שלכם הוא האור שבהם. 38 שירים שלמים של מוזיקאים אמיתיים חופשיים לסרטונים, 51 תבניות חדשות חתוכות לפיהם, ואפשר לנגן את העריכה בעצמכם לפי השיר. הילוך איטי מקבל תמונות אמיתיות משלו, והחיפוש עושה מה שכותבים בו. סרטונים מגיעים מהטלפון בלי כבל, כותרות וצלילים נשארים עם הקליפ שלהם, אפשר להסתיר פנים, והכול מצויר בדרך הרבה יותר קלה. הסרטונים, ההגדרות והקבצים שלכם נשארים במקום.",
+  "pub_date": "2026-12-30T07:19:09.103Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/windows/BCUT-0.1.0-beta.4-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1ZNbjNMV2N4c1ZvRUxQaWxlYlU4NGxaRDJqZlVGQm9UcllXbGxDUFdPNnJjRHkvNGpLVEJna2wwU1MyeExyNTBHclp4azhDTS9Ob0VXaWRUWUwzbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk4MjI2CWZpbGU6QkNVVC0wLjEuMC1iZXRhLjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS40CnVWbGJUTVdhZUEyeG9VM1Z1aWRYUFNRUEczbUc0NElkWlJHeG1UazJGeHkzMjh5K2JlMFJRbFowTjdVQk1EMXJ2T2tGQkVWOUpaODVINFQ3ZVhvQkNBPT0K"
+      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/windows/Kontracut-0.1.0-beta.5-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2FuOVdYbGlQbjlia25mUkhZU255b1lhZWhFZ3RJNTFTTFVwbVlNeUh4QjhTV0lBSFQ1NVhmblVTeVkxUDBnbDlacHgxOFBYNnk1SHR1YTVWSXVkdGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE1MDU5CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNS1zZXR1cC5leGUJdmVyc2lvbjowLjEuMC1iZXRhLjUKaGZwMysyNEhFaHREVmh1TnNHdWZ4dmZkVmNwcXMvTXYzWDM3cTRhMUZnWS9UdWxKaHYvalAxMDgrRXZNMERIUjNWNXl1a1FvMjlaYjBwTzdSaEtSQWc9PQo="
     }
   }
 }
