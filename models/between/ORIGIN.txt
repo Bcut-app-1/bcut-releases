@@ -1,0 +1,17 @@
+Where the net that sees how everything moves from one picture to the next comes from. It is not in Kontracut's download: it
+is fetched once, when somebody asks for real slow motion, from the releases repository (`models/between`); its size and
+SHA-256 stand in crates/bcut-core/src/media/between.rs, and nothing else is ever opened.
+
+between-1.onnx   RIFE 4.25 lite (Practical-RIFE), Copyright (c) 2021 hzwer, MIT: rife.LICENSE
+                 github.com/hzwer/Practical-RIFE; "Real-Time Intermediate Flow Estimation for Video Frame Interpolation",
+                 Z. Huang, T. Zhang, W. Heng, B. Shi, S. Zhou (ECCV 2022); first at github.com/megvii-research/ECCV2022-RIFE,
+                 Copyright (c) Megvii Inc., MIT: rife-first.LICENSE
+                 ONNX file by t9749: huggingface.co/t9749/rife-4.25-lite-onnx at 8d1488a82e19fd2f2ca5b3ee1d1bfacd6787b9df,
+                 rife_v425lite.onnx, SHA-256 702802d0862ab78f2d72133c6bc3768e7e89b81756f7cd51d1055a2fe3d06577
+
+Changed: tools/cut.py takes out only what says how everything moves and which of the two pictures shows it, for the middle
+of the way, and rounds the weights to 16 bits. The new pictures are drawn from that by Kontracut itself (src/ways.rs, and
+FS_BETWEEN in src/preview/gl/shaders.ts).
+
+Read on 2026-12-25. The licence of the weights: "The content of these links is under the same MIT license as this project"
+(README of Practical-RIFE, over the list of models).

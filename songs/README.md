@@ -1,0 +1,44 @@
+# Songs Kontracut fetches
+
+Whole songs, and in `heard/` the part of each that one hears while choosing. Kontracut, a free video editor, fetches a
+song when somebody puts it into a film. They are the work of the musicians named here, who gave everybody leave to use
+them. Whoever uses one names its musician, as the licence asks.
+
+- [Dancing With Lightning](https://freemusicarchive.org/music/Kellee_Maize/The_5th_Element/01_Dancing_With_Lightning) by Kellee Maize, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus; the program itself carries a shortened piece of it.
+- [In Tune (Remix 2)](https://freemusicarchive.org/music/Kellee_Maize/The_Remixes/In_Tune_-_Remix_2) by Kellee Maize, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Stronger Living](https://freemusicarchive.org/music/CuzOH_Black_Feat_Wordsmith/FrostWire_Creative_Commons_Mixtape_Volume_4/05_Wordsmith_Stronger_Living_The_Backstage_EP_FROSTCLICK_FROSTWIRE_CREATIVE_COMMONS_MIXTAPE_VOL_4) by CuzOH! Black Feat. Wordsmith, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Belong](https://freemusicarchive.org/music/Kellee_Maize/The_5th_Element/11_Belong) by Kellee Maize, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Can't Shake You](https://freemusicarchive.org/music/Mise/Plastic_Love/Mise_-_Plastic_Love_-_18_Cant_Shake_You) by Mise Darling, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Belview](https://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_06_Belview1/) by C. Scott, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Loudness set, stored as Opus.
+- [The Great](https://freemusicarchive.org/music/Broke_For_Free/Slam_Funk/Broke_For_Free_-_Slam_Funk_-_03_The_Great) by Broke For Free, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Loudness set, stored as Opus.
+- [Beat Cook Up 4](https://freemusicarchive.org/music/JBlanked/Friendly_Takeover/Beat_Cook_Up_4) by JBlanked, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Make Funk](https://freemusicarchive.org/music/holiznacc0/bassic/make-funk/) by HoliznaCC0, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Loudness set, stored as Opus; the program itself carries a shortened piece of it.
+- [Ronin](https://freemusicarchive.org/music/exetexe/free-stuff-v1/ronin/) by EXETEXE, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Poor, But Happy](https://freemusicarchive.org/music/holiznacc0/busted-guitar-lofi-edit/poor-but-happy/) by HoliznaCC0, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Loudness set, stored as Opus; the program itself carries a shortened piece of it.
+- [Nightrise](https://freemusicarchive.org/music/Jens_East_ft_Henk/Nightrise_1702/Jens_East_-_Nightrise/) by Jens East, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus; the program itself carries a shortened piece of it.
+- [Enthusiast](https://freemusicarchive.org/music/Tours/Enthusiast/Tours_-_Enthusiast/) by Tours, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Loudness set, stored as Opus.
+- [Night Owl](https://freemusicarchive.org/music/Broke_For_Free/Directionless_EP/Broke_For_Free_-_Directionless_EP_-_01_Night_Owl/) by Broke For Free, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Loudness set, stored as Opus.
+- [New Touch](https://freemusicarchive.org/music/Airglow/Memory_Bank/AIRGLOW_-_Memory_Bank_-_07_New_Touch/) by Airglow, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Daisy](https://freemusicarchive.org/music/zight/single/daisy-edm-instrumental/) by Zight, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [I Won't Fall In Love](https://freemusicarchive.org/music/Jens_East_ft_Henk/I_Wont_Fall_In_Love_1068/Jens_East_-_I_Wont_Fall_In_Love_feat_MaryLinn_master_24bit_1625/) by Jens East, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Every Time](https://freemusicarchive.org/music/Katy_Kirby/Katy_Kirby/Katy_Kirby_-_3_-_01_Every_Time/) by Katy Kirby, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Happy Dance](https://freemusicarchive.org/music/cedric-galke/single/happy-dance/) by Cedric Galke, Fachhochschule Dortmund, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus; the program itself carries a shortened piece of it.
+- [End Of The Road](https://freemusicarchive.org/music/anthem-of-rain/freedom/end-of-the-road-instrumental/) by Anthem of Rain, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Alive (Doing It Right)](https://freemusicarchive.org/music/Mise/Alive_Doing_It_Right/MISE_-_Alive_Doing_It_Right_-_Single_-_02_Alive_Doing_It_Right_-Instrumental-) by Mise Darling, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Bathed in Fine Dust](https://freemusicarchive.org/music/Andy_G_Cohen/MUL__DIV_1198/Andy_G_Cohen_-_MULDIV_-_07_-_Bathed_in_Fine_Dust/) by Andy G. Cohen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Driving](https://freemusicarchive.org/music/jan-michael-hokenschnieder/single/driving/) by Jan-Michael Hökenschnieder, Fachhochschule Dortmund, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Stomp](https://freemusicarchive.org/music/mr-smith/studio-city/stomp/) by Mr Smith, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Running Waters](https://freemusicarchive.org/music/Jason_Shaw/Audionautix_Acoustic/RUNNING_WATERS______________2-46/) by Jason Shaw, [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/). Loudness set, stored as Opus.
+- [Unexpected Hoedown](https://freemusicarchive.org/music/Doctor_Turtle/Flush_Your_Rolex_1416/unexpected_hoedown_in_bagging_area/) by Doctor Turtle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Wild Heart](https://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart/Bryan_Mathys_-_Wild_Heart_-_04_Wild_Heart/) by Bryan Mathys, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Japan](https://freemusicarchive.org/music/Yakov_Golman/Piano_album_1/Yakov_Golman_-_Japan/) by Yakov Golman, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Snowing](https://freemusicarchive.org/music/Peter_Rudenko/15_Etudes/12_-_Peter_Rudenko_-_Snowing/) by Peter Rudenko, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Loudness set, stored as Opus.
+- [Candlepower](https://chriszabriskie.com/use/) by Chris Zabriskie, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [High Noon III](https://freemusicarchive.org/music/mr-smith/fever-dreams-1/high-noon-iii-spanish-guitar-mix/) by Mr Smith, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Hustlin Broadway](https://freemusicarchive.org/music/John_Bartmann/retro-boogie/hustlin-broadway/) by John Bartmann, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Funky Groove](https://freemusicarchive.org/music/cedric-galke/single/funky-groove-1/) by Cedric Galke, Fachhochschule Dortmund, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Warm Duck Shuffle](https://freemusicarchive.org/music/arnebhus/arnebhus_-_Singles/Warm_Duck_Shuffle/) by Arne Huseby, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Loudness set, stored as Opus.
+- [Rampi Rampi](https://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/05_-Rampi_Rampi/) by Turku, Nomads of the Silk Road, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Katman Don’t](https://freemusicarchive.org/music/mr-smith/studio-city/katman-dont/) by Mr Smith, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Loudness set, stored as Opus.
+- [Balkan Party](https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/balkan-gypsy-party/) by John Bartmann, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Loudness set, stored as Opus.
+- [West in Africa](https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/west-in-africa/) by John Bartmann, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Loudness set, stored as Opus.
