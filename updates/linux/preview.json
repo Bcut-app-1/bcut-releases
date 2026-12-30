@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.5",
-  "notes": "Kontracut is the new name of BCUT, and this is its second chapter. Every screen is new: black, white and grey, with your film as the light in it. 38 whole songs by real musicians are free for your films, 51 new templates are cut to them, and you can play an edit to the music with your own hands. Slow motion gets real pictures of its own, and the search does what you write into it. Films come from the phone without a cable, titles and sounds stay with their shots, faces can be hidden, and everything draws in a much lighter way. Your films, settings and files stay where they are.\n\n‏Kontracut הוא השם החדש של BCUT, וזה הפרק השני שלו. כל המסכים חדשים: שחור, לבן ואפור, והסרטון שלכם הוא האור שבהם. 38 שירים שלמים של מוזיקאים אמיתיים חופשיים לסרטונים, 51 תבניות חדשות חתוכות לפיהם, ואפשר לנגן את העריכה בעצמכם לפי השיר. הילוך איטי מקבל תמונות אמיתיות משלו, והחיפוש עושה מה שכותבים בו. סרטונים מגיעים מהטלפון בלי כבל, כותרות וצלילים נשארים עם הקליפ שלהם, אפשר להסתיר פנים, והכול מצויר בדרך הרבה יותר קלה. הסרטונים, ההגדרות והקבצים שלכם נשארים במקום.",
-  "pub_date": "2026-12-30T07:17:37.261Z",
+  "version": "0.1.0-beta.6",
+  "notes": "Motion blur as a camera has it: one switch for the whole film, and clips, titles and transitions are smeared along their way. Another one does it inside a clip, for a game, a run or a clip that was sped up. Place and date stay with you: a new tool shows what a photo or a film from a phone tells beside its picture and saves copies that tell nothing, and packed projects leave it out by themselves. For the evening of 31 December there is a new film: your pictures stand inside four huge numerals, until the 6 falls off and the 7 crashes in on the beat. And Kontracut stands still far less: small pictures of templates, effects and transitions come one after the other, and meanwhile everything can be pressed. The small windows can be used by keyboard alone, and words in Hebrew and Arabic were read once more from beginning to end.\n\n‏טשטוש תנועה כמו במצלמה: מתג אחד לכל הסרטון, וקליפים, כותרות ומעברים נמרחים לאורך הדרך שלהם. ויש עוד מתג, שעושה את זה בתוך הקליפ עצמו: למשחק, לריצה או לקליפ שהאיצו אותו. המיקום והתאריך נשארים אצלכם: כלי חדש מראה מה תמונה או סרטון מהטלפון מספרים, ושומר עותקים שלא מספרים כלום, ופרויקט שאורזים משאיר את זה בחוץ לבד. ל־31 בדצמבר מחכה סרטון חדש: התמונות שלכם בתוך ארבע ספרות ענקיות, עד שה־6 נופל וה־7 נוחת על הביט. חוץ מזה, Kontracut נתקע הרבה פחות: התמונות הקטנות של התבניות, האפקטים והמעברים מופיעות אחת אחרי השנייה, ובינתיים אפשר ללחוץ על הכול. בחלונות הקטנים אפשר להשתמש גם רק עם המקלדת, וכל המילים בעברית ובערבית עברו קריאה נוספת, מההתחלה עד הסוף.",
+  "pub_date": "2026-12-30T12:34:05.375Z",
   "platforms": {
     "linux-x86_64": {
       "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2UxdTdZTkZHOW1pTHRCU3MrbENqVkpydFpUajRiRWphMFkrODc3SSt1aXdFb2tRYzVlQSs3Wmh4QjBMMFo1QWRFMWNVbXQ4MjNiY3RJbXdFY0lpM0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE0NDkzCWZpbGU6S29udHJhY3V0Lm9wZW4uQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjUKYVBYOWdxMUFCNGNhN3NYeWtyTkNwMFFxcTk2NE42U1gzYmZoQmRiUFovdExqUHpMYVNXNGRrQ09ycTU4SUlTOVJsUmNhWHVPYU1CbHNwbGVyendTQlE9PQo=",
-      "sha256": "00445493f6b256680b6475280ed2cc05ef41dfa0cac2b6236e14fad4e45d03f5",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1p0MWJuZEdiV0NEK0p1Qnc2WXV6bzlILy9jcEgzRFVUSDRVWDdMMHpFcXZCSTA3eTRiU3hvWUpGL0JvblhaLzllTXhOWGNaMDNXZDNTNTU3WkIzaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMyOTY5CWZpbGU6S29udHJhY3V0Lm9wZW4uQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjYKek8zcnA5WloxZWlhOUNEV3ErazF5Tkt3RjlYcTNuMWRGZDcvaFhjM2k0RncyQ2xsc1p3VnE3R1VrUFBpYkRFTUdocjBRbEFNSkhSd0lXSkNWOEU4RFE9PQo=",
+      "sha256": "889b67ba3333511cba97f10e705f960e22625a9652c6374bf59f1de6d81fbd31",
       "whole": {
         "version": "0.1.0-beta.2",
         "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
@@ -53,6 +53,22 @@
           "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.5-00445493.step",
           "size": 9650,
           "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2FKY2M2OCs1cHNCNER6NEw2UVU3YUQxcXpGTG1ZNnozb09GMGl5RklXcEVhVVozYXVWMUlFeEI2RVZWNi9jQ2RGQXM3T3dGNS91RjlsWHp1VkttOWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE1MDU2CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNS0wMDQ0NTQ5My5zdGVwCXZlcnNpb246MC4xLjAtYmV0YS41CnlwV2hWS1VLYVRibHJ6VVJXWGpXTFk4TWZjMzBGRFF2QWlQdUhhYzRlemNkcTBnTHBzTG9pYUNrcC81TTZPblRuN0JMWnRJSVZsVU0zNmhNYlRMZkRBPT0K"
+        },
+        {
+          "from": "00445493f6b256680b6475280ed2cc05ef41dfa0cac2b6236e14fad4e45d03f5",
+          "to": "889b67ba3333511cba97f10e705f960e22625a9652c6374bf59f1de6d81fbd31",
+          "version": "0.1.0-beta.6",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.5-to-0.1.0-beta.6-889b67ba.step",
+          "size": 3334624,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1JsZWxTRnR6RUVoOUlMRFowNnVNUmNrKzlDeGZackdPZTQ3dXFPVzZ6eWFZNmR3ZFRBaHJNVzFxT1JraFpOVVN2cnpJazQ2Z2tWaFdjQXdXVGZpU1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0MDIyCWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNS10by0wLjEuMC1iZXRhLjYtODg5YjY3YmEuc3RlcAl2ZXJzaW9uOjAuMS4wLWJldGEuNgovYVVmQlg3a2U0bmtDZXRiNmlpWC9TN0RGOTVtbkxmMzh2NFEwQ1RTYkQ0YXprVVN0M2I5RzZHYld2OHR4aUo3Wis5cTR2Ri9PSnFmUEhJZmJNK1hEdz09Cg=="
+        },
+        {
+          "from": "1baf4e29ee7bed3058dc8a749acc8dfdd50db0aaa718e91b65a239095b705889",
+          "to": "889b67ba3333511cba97f10e705f960e22625a9652c6374bf59f1de6d81fbd31",
+          "version": "0.1.0-beta.6",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.6-889b67ba.step",
+          "size": 12607,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2FKZHkrYU1ObmFNeU9nZC82WTFLdU4zeWJRdVlXV3VtT3FCMkxzbllGQ1RScjlpdGNQeG44VU5vODJHS2x4VEpqMWl1T0V0eDFoUjFKWkp6dmZ4K0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0MDQ0CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNi04ODliNjdiYS5zdGVwCXZlcnNpb246MC4xLjAtYmV0YS42CjBrbzJVeVVlOXBFNmk4TmMxTnAxTXFETVBhUlkzTStRVG84dnVXQUx0OE1XYUtjamg3WnFpWWk2bmNvSnRXWitqRU5QR3JBVFdtWDR6dEVJTWsxNkF3PT0K"
         }
       ]
     }
