@@ -11,3 +11,5 @@ Made with Kontracut.
   Films: Sintel, (c) copyright Blender Foundation | durian.blender.org, CC BY 3.0; Tears of Steel, (CC) Blender Foundation | mango.blender.org, CC BY 3.0;
   Cosmos Laundromat, (CC) Blender Foundation | gooseberry.blender.org, CC BY; Spring, (CC) Blender Foundation | cloud.blender.org/spring, CC BY 4.0;
   Charge and Wing It!, (CC) Blender Foundation | studio.blender.org, CC BY 4.0. Pictures, cut and recoloured.
+- `kontracut-edit-upright-4k120.mp4` (2160×3840, 120 pictures a second, HEVC) and `kontracut-edit-upright-4k60.mp4` (the same film with 60 pictures a second, H.264):
+  the same edit upright, for phones; the same music and films as above.
