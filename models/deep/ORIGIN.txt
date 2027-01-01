@@ -1,0 +1,18 @@
+Where the net that sees how near everything in a photograph is comes from. It is not in Kontracut's download: it is fetched
+once, when somebody asks for depth, from the releases repository (`models/deep`); its size and SHA-256 stand in
+crates/bcut-core/src/media/deep.rs, and nothing else is ever opened.
+
+depth-1.onnx     Depth Anything V2, the Small one, Apache-2.0: depth-anything.LICENSE
+                 github.com/DepthAnything/Depth-Anything-V2; "Depth Anything V2", L. Yang, B. Kang, Z. Huang, Z. Zhao, X. Xu,
+                 J. Feng, H. Zhao (NeurIPS 2024)
+                 weights: huggingface.co/depth-anything/Depth-Anything-V2-Small at 03876f8651c73a60fe4c2c48294e09fcb6838fcf
+                 ONNX file in 16 bits: huggingface.co/onnx-community/depth-anything-v2-small at
+                 4472b7362082ad9968fee890ca0f1e5aca36b93d, onnx/model_fp16.onnx, 49,642,442 bytes,
+                 SHA-256 2df6223f206b5164e21f664ace61dabeb9bb6a49b8b5a3e00510b4807d0f5b04
+
+Unchanged. The larger ones of the same family (Base, Large, Giant) are under CC BY-NC 4.0, may not be used for money, and are
+not used here. Everything else, the edges, what is made up behind them and the picture itself, is Kontracut's own
+(src/edges.rs, src/fill.rs, src/layers.rs, and FS_DEEP in src/preview/gl/shaders.ts).
+
+Read on 2026-12-30. The licence of the weights: "Depth-Anything-V2-Small model is under the Apache-2.0 license"
+(README of Depth-Anything-V2, LICENSE).

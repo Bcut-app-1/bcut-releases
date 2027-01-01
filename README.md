@@ -67,10 +67,11 @@ source code in `usr/share/doc/kontracut/SOURCES.md`. To read it:
 ./Kontracut-0.1.0-beta.7.AppImage --appimage-extract usr/share/doc/kontracut
 ```
 
-`models/` holds EdgeTAM (Meta, Apache-2.0) and DPDFNet (Ceva, Apache-2.0), unchanged, and the part of
-RIFE 4.25 lite (hzwer, MIT) that sees how everything moves: Kontracut fetches the first when somebody
-asks for the finer way of cutting a figure out of a film, the second when somebody makes a voice clear,
-the third when somebody wants real slow motion. Their licences lie beside them.
+`models/` holds EdgeTAM (Meta, Apache-2.0), DPDFNet (Ceva, Apache-2.0) and Depth Anything V2 Small
+(Apache-2.0), unchanged, and the part of RIFE 4.25 lite (hzwer, MIT) that sees how everything moves:
+Kontracut fetches the first when somebody asks for the finer way of cutting a figure out of a film,
+the second when somebody makes a voice clear, the third when somebody gives a picture depth, the
+fourth when somebody wants real slow motion. Their licences lie beside them.
 
 ---
 

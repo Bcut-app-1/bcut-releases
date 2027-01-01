@@ -15,5 +15,10 @@ it once, when somebody first makes a voice clear.
 beside it. `ORIGIN.txt` there says where it comes from and what was changed. It is fetched once, when somebody first asks
 for real slow motion.
 
+`deep/` — the net that sees how near everything in a photograph is, for depth:
+[Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2), the Small one (L. Yang and others, NeurIPS 2024),
+under the Apache License 2.0, which lies beside it; unchanged, in 16 bits. `ORIGIN.txt` there says where it comes from. It is
+fetched once (47 MB), when somebody first gives a picture depth.
+
 The models that write down what is said are fetched from [huggingface.co](https://huggingface.co), where their makers keep
 them. Every file is checked before it is used, and everything is worked out on the person's own computer.
