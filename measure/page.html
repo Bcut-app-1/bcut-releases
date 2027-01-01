@@ -1,0 +1,69 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>start</title>
+<style>
+  html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; color: #fff; font: 500 15px/1.5 sans-serif; }
+  .room { position: fixed; inset: 0; border-radius: 18px; overflow: hidden; background: #161616; }
+  .room > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .shade { position: absolute; inset: 0; background: linear-gradient(transparent 40%, rgb(0 0 0 / .7)); }
+  #b { will-change: opacity; opacity: 0; }
+  .moves #b { animation: f .64s cubic-bezier(.4, 0, .2, 1) infinite alternate; }
+  @keyframes f { from { opacity: 0; } to { opacity: 1; } }
+  h1 { position: absolute; left: 64px; bottom: 300px; margin: 0; font-size: 72px; line-height: 1; filter: drop-shadow(0 2px 18px rgb(0 0 0 / .6)); }
+  .row { position: absolute; left: 64px; right: 64px; bottom: 132px; display: flex; gap: 16px; }
+  .card { flex: 1; height: 150px; border-radius: 16px; overflow: hidden; box-shadow: 0 12px 34px rgb(0 0 0 / .45); background: #222; }
+  .card img { width: 100%; height: 100%; object-fit: cover; }
+  .moves .card:nth-child(3) { animation: l .9s ease-in-out infinite alternate; }
+  @keyframes l { to { transform: translateY(-10px) scale(1.04); } }
+  .dock { position: absolute; left: 50%; bottom: 22px; width: 760px; height: 76px; margin-left: -380px; border-radius: 38px;
+    background: rgb(40 40 40 / .45); backdrop-filter: blur(22px) saturate(1.5); box-shadow: inset 0 1px 0 rgb(255 255 255 / .25); }
+  #p { position: absolute; left: 64px; top: 64px; width: min(900px, 70%); height: min(430px, 55%); overflow: hidden; border-radius: 16px; display: none;
+    background: linear-gradient(120deg, #2b2b2b, #5a5a5a, #222); background-size: 300% 100%; }
+  .paints #p { display: block; }
+  /* Only the two pictures: what the way to the screen costs alone. */
+  .light .dock, .light h1, .light .row, .light .shade { display: none; }
+  #p p { margin: 8px 20px; }
+</style>
+<div class="room">
+  <img id="a"><img id="b"><div class="shade"></div>
+  <h1>Kontracut</h1>
+  <div id="p"></div>
+  <div class="row"><div class="card"><img></div><div class="card"><img></div><div class="card"><img></div><div class="card"><img></div><div class="card"><img></div></div>
+  <div class="dock"></div>
+</div>
+<script>
+  // Pictures with as much in them as a photograph, made here so that nothing has to be fetched.
+  let seed = 7;
+  const chance = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  async function picture(w, h, light) {
+    const c = document.createElement("canvas"); c.width = w; c.height = h;
+    const g = c.getContext("2d");
+    g.fillStyle = `rgb(${light},${light},${light})`; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 260; i++) {
+      const x = chance() * w, y = chance() * h, r = 12 + chance() * chance() * 220, v = Math.floor(chance() * 255);
+      const s = g.createRadialGradient(x, y, 0, x, y, r);
+      s.addColorStop(0, `rgba(${v},${Math.min(255, v + 12)},${v},.55)`); s.addColorStop(1, "rgba(0,0,0,0)");
+      g.fillStyle = s; g.fillRect(x - r, y - r, 2 * r, 2 * r);
+    }
+    const blob = await new Promise((done) => c.toBlob(done, "image/jpeg", 0.9));
+    return URL.createObjectURL(blob);
+  }
+  const show = (img, url) => new Promise((done) => { img.onload = img.onerror = done; img.src = url; });
+  let round = 0;
+  function paint(t) {
+    if (!document.body.classList.contains("paints")) return;
+    const p = document.getElementById("p");
+    p.style.backgroundPosition = `${(t / 12) % 300}% 0`;
+    p.firstElementChild.textContent = `${++round} · ${t.toFixed(0)}`;
+    requestAnimationFrame(paint);
+  }
+  const light = location.hash === "#light" ? " light" : "";
+  function go(part) { document.body.className = part + light; if (part === "paints") requestAnimationFrame(paint); }
+  (async () => {
+    const W = Math.max(innerWidth, 400), H = Math.max(innerHeight, 260);
+    const a = await picture(W, H, 60), b = await picture(W, H, 120), small = await picture(480, 300, 90);
+    await Promise.all([show(document.getElementById("a"), a), show(document.getElementById("b"), b), ...[...document.querySelectorAll(".card img")].map((i) => show(i, small))]);
+    document.getElementById("p").innerHTML = Array.from({ length: 14 }, (_, i) => `<p>${i + 1}. Every picture of a film, every word and every sound, in one place.</p>`).join("");
+    requestAnimationFrame(() => requestAnimationFrame(() => { document.title = "ready"; }));
+  })();
+</script>
