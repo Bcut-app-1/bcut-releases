@@ -1,10 +1,10 @@
 c4c6d885c2b2926dc6f2c2e0590f2a0a8bb21bcb32a7b9d0f766149cfc3d1ba0  linux/BCUT-0.1.0-beta.2.AppImage
-b4873fe49bb19e2276b743c1d7051736e4fe614c0756a6dfa00d7385e75f2ec2  linux/Kontracut-0.1.0-beta.7.AppImage
-347c36602efb55bf20b6a9ca8c68e1d0fe1a3818ed387895de7980c85cd8d8a5  linux/Kontracut-0.1.0-beta.7.AppImage.1
-e8cd30bb1afb6f3f73611c75c6d26022fa60404c8e847d38018cf3152115c7fa  linux/Kontracut-0.1.0-beta.7.AppImage.2
 e547737534ad360290e9972238ed9bfcb58bc64d518760682f7cab9190e878cf  linux/Kontracut-0.1.0-beta.8.AppImage
 ad8cea53d56a11a06e77632d47578764023f646e27e1f9a9572d35179422cb20  linux/Kontracut-0.1.0-beta.8.AppImage.1
 ef30e944cc238d02d24d73511b42018e3df7f7b0bb27242b6c6295f4c09a621f  linux/Kontracut-0.1.0-beta.8.AppImage.2
+3cab897c90a8e17f689e33926d2cce965ff54610594adb3fd0f31fb55eb63f1b  linux/Kontracut-0.1.0-beta.9.AppImage
+fcc0a1bbdeeef6b5f43bfc0561be8231340cacb4a100214a858d5dab7d1c5d08  linux/Kontracut-0.1.0-beta.9.AppImage.1
+e7daeeb7355fd0c6e6887063446e6ba42fb588f2565a5b25431f6c85fce29fbd  linux/Kontracut-0.1.0-beta.9.AppImage.2
 0283ff3586159199f79e6c9a241fb63342ed339bbf5539f941fd239362fc813e  updates/windows/BCUT-0.1.0-beta.3-setup.exe
 d78b4bdf04ccd311d6b288148e093e1925ae6af1e2066ea75418a3996554d358  updates/windows/BCUT-0.1.0-beta.4-setup.exe
 a282580575dd7b674483e06873581b15b9796e66dc8ce8a9788e9fc5d9a311e9  windows/BCUT-0.1.0-beta.2-setup.exe
