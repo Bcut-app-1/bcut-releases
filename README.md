@@ -8,8 +8,8 @@ under the former name updates itself.
 
 | | |
 | --- | --- |
-| Linux | [**Download Kontracut 0.1.0-beta.9**](#pieces) (117 MB) |
-| Windows 10 and 11 | [**Download Kontracut 0.1.0-beta.8**](windows/Kontracut-0.1.0-beta.8-setup.exe?raw=true) (57 MB) |
+| Linux | [**Download Kontracut 0.1.0-beta.10**](#pieces) (121 MB) |
+| Windows 10 and 11 | [**Download Kontracut 0.1.0-beta.10**](windows/Kontracut-0.1.0-beta.10-setup.exe?raw=true) (61 MB) |
 
 > **Beta.** Kontracut is young, so expect a rough edge here and there. Every copy updates
 > itself: it checks for a new version when it starts and every few hours, downloads it in
@@ -31,12 +31,12 @@ Films and settings stay as they are.
 **Or by hand:**
 
 <a name="pieces"></a>
-The file is larger than GitHub lets a file be, so it lies here in 2 pieces. Two lines in a terminal join and
+The file is larger than GitHub lets a file be, so it lies here in 3 pieces. Two lines in a terminal join and
 check them:
 
 ```bash
-curl -fL "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.9.AppImage.[1-2]" > Kontracut.AppImage
-echo "3cab897c90a8e17f689e33926d2cce965ff54610594adb3fd0f31fb55eb63f1b  Kontracut.AppImage" | sha256sum -c && chmod +x Kontracut.AppImage
+curl -fL "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.10.AppImage.[1-3]" > Kontracut.AppImage
+echo "9863febd0955e27066d3023bf480a0919a731f91a14d7a12f5a4bcfeda6e8de2  Kontracut.AppImage" | sha256sum -c && chmod +x Kontracut.AppImage
 ```
 
 They make `Kontracut.AppImage`, which can be opened at once.
@@ -76,7 +76,7 @@ each under its own licence. The Linux file lists every one of them with a link t
 source code in `usr/share/doc/kontracut/SOURCES.md`. To read it:
 
 ```bash
-./Kontracut-0.1.0-beta.9.AppImage --appimage-extract usr/share/doc/kontracut
+./Kontracut-0.1.0-beta.10.AppImage --appimage-extract usr/share/doc/kontracut
 ```
 
 `models/` holds EdgeTAM (Meta, Apache-2.0), DPDFNet (Ceva, Apache-2.0) and Depth Anything V2 Small
@@ -98,8 +98,8 @@ fourth when somebody wants real slow motion. Their licences lie beside them.
 
 | | |
 | --- | --- |
-| לינוקס | [**הורדת Kontracut 0.1.0-beta.9**](#pieces-he) (117 מ״ב) |
-| Windows 10 ו־11 | [**הורדת Kontracut 0.1.0-beta.8**](windows/Kontracut-0.1.0-beta.8-setup.exe?raw=true) (57 מ״ב) |
+| לינוקס | [**הורדת Kontracut 0.1.0-beta.10**](#pieces-he) (121 מ״ב) |
+| Windows 10 ו־11 | [**הורדת Kontracut 0.1.0-beta.10**](windows/Kontracut-0.1.0-beta.10-setup.exe?raw=true) (61 מ״ב) |
 
 > **בטא.** ‏Kontracut עוד צעיר, ולכן פה ושם יכולה להיות תקלה. כל עותק מתעדכן לבד: הוא בודק
 > אם יש גרסה חדשה כשהוא נפתח וכל כמה שעות, מוריד אותה ברקע, בודק את החתימה שלה ומתקין
@@ -119,12 +119,12 @@ curl -fsSL https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux
 **או ביד:**
 
 <a name="pieces-he"></a>
-הקובץ גדול ממה ש־GitHub מקבל, ולכן הוא מונח כאן ב־2 חלקים. שתי שורות במסוף מחברות אותם ובודקות
+הקובץ גדול ממה ש־GitHub מקבל, ולכן הוא מונח כאן ב־3 חלקים. שתי שורות במסוף מחברות אותם ובודקות
 את הקובץ:
 
 ```bash
-curl -fL "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.9.AppImage.[1-2]" > Kontracut.AppImage
-echo "3cab897c90a8e17f689e33926d2cce965ff54610594adb3fd0f31fb55eb63f1b  Kontracut.AppImage" | sha256sum -c && chmod +x Kontracut.AppImage
+curl -fL "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.10.AppImage.[1-3]" > Kontracut.AppImage
+echo "9863febd0955e27066d3023bf480a0919a731f91a14d7a12f5a4bcfeda6e8de2  Kontracut.AppImage" | sha256sum -c && chmod +x Kontracut.AppImage
 ```
 
 כך נוצר `Kontracut.AppImage`, ואפשר לפתוח אותו מיד.
