@@ -1,30 +1,30 @@
 {
-  "version": "0.1.0-beta.6",
-  "pub_date": "2026-12-30T12:34:05.367Z",
+  "version": "0.1.0-beta.7",
+  "pub_date": "2026-12-31T23:43:01.897Z",
   "channel": "beta",
   "files": [
     {
       "system": "linux",
       "kind": "appimage",
-      "name": "Kontracut-0.1.0-beta.6.AppImage",
-      "version": "0.1.0-beta.6",
-      "pub_date": "2026-12-30T12:34:05.367Z",
-      "size": 112163320,
-      "sha256": "1baf4e29ee7bed3058dc8a749acc8dfdd50db0aaa718e91b65a239095b705889",
+      "name": "Kontracut-0.1.0-beta.7.AppImage",
+      "version": "0.1.0-beta.7",
+      "pub_date": "2026-12-31T23:43:01.897Z",
+      "size": 116799992,
+      "sha256": "b4873fe49bb19e2276b743c1d7051736e4fe614c0756a6dfa00d7385e75f2ec2",
       "parts": [
-        "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.6.AppImage.1",
-        "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.6.AppImage.2"
+        "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.7.AppImage.1",
+        "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/Kontracut-0.1.0-beta.7.AppImage.2"
       ]
     },
     {
       "system": "windows",
       "kind": "setup",
-      "name": "Kontracut-0.1.0-beta.6-setup.exe",
-      "version": "0.1.0-beta.6",
-      "pub_date": "2026-12-30T12:34:07.285Z",
-      "size": 52216269,
-      "sha256": "5972e24919d0e6875205b6aa3c25561741231c90bef409020759ead3d062a293",
-      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/windows/Kontracut-0.1.0-beta.6-setup.exe"
+      "name": "Kontracut-0.1.0-beta.7-setup.exe",
+      "version": "0.1.0-beta.7",
+      "pub_date": "2026-12-31T23:43:06.871Z",
+      "size": 56892662,
+      "sha256": "b3065f7df03c5d0130f35e65ff478f0f7ca0e9255f140696aa4ce8b12631107a",
+      "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/windows/Kontracut-0.1.0-beta.7-setup.exe"
     }
   ]
 }

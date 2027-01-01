@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.6",
-  "notes": "Motion blur as a camera has it: one switch for the whole film, and clips, titles and transitions are smeared along their way. Another one does it inside a clip, for a game, a run or a clip that was sped up. Place and date stay with you: a new tool shows what a photo or a film from a phone tells beside its picture and saves copies that tell nothing, and packed projects leave it out by themselves. For the evening of 31 December there is a new film: your pictures stand inside four huge numerals, until the 6 falls off and the 7 crashes in on the beat. And Kontracut stands still far less: small pictures of templates, effects and transitions come one after the other, and meanwhile everything can be pressed. The small windows can be used by keyboard alone, and words in Hebrew and Arabic were read once more from beginning to end.\n\n‏טשטוש תנועה כמו במצלמה: מתג אחד לכל הסרטון, וקליפים, כותרות ומעברים נמרחים לאורך הדרך שלהם. ויש עוד מתג, שעושה את זה בתוך הקליפ עצמו: למשחק, לריצה או לקליפ שהאיצו אותו. המיקום והתאריך נשארים אצלכם: כלי חדש מראה מה תמונה או סרטון מהטלפון מספרים, ושומר עותקים שלא מספרים כלום, ופרויקט שאורזים משאיר את זה בחוץ לבד. ל־31 בדצמבר מחכה סרטון חדש: התמונות שלכם בתוך ארבע ספרות ענקיות, עד שה־6 נופל וה־7 נוחת על הביט. חוץ מזה, Kontracut נתקע הרבה פחות: התמונות הקטנות של התבניות, האפקטים והמעברים מופיעות אחת אחרי השנייה, ובינתיים אפשר ללחוץ על הכול. בחלונות הקטנים אפשר להשתמש גם רק עם המקלדת, וכל המילים בעברית ובערבית עברו קריאה נוספת, מההתחלה עד הסוף.",
-  "pub_date": "2026-12-30T12:34:05.367Z",
+  "version": "0.1.0-beta.7",
+  "notes": "Kontracut lagged, on Windows and on Linux, so everything else had to wait: we looked for whatever held it up and repaired it piece by piece. Every press is answered the moment it is made, places open sooner, templates show their picture at once, and the timeline zooms smoothly with hundreds of clips. Light copies of new films take a third of the processor and stand still while a film plays. Where the window's pictures still come late, Kontracut goes lighter by itself, and Settings, Playing shows how smooth every place is. On Linux, fast screens get as many pictures as they can show. What nobody sees is not drawn any more: clips in space, close zooms and motion blur come several times faster, in exports, too. Seven greetings were made anew, with ideas of their own and songs by real musicians, the film of the new year ends better, and the app's own typeface is there for titles.\n\n‏Kontracut היה לאגי, גם ב־Windows וגם ב־Linux, אז כל השאר חיכה: חיפשנו כל מה שתקע אותו ותיקנו דבר אחרי דבר. כל לחיצה נענית ברגע שלוחצים, הדפים נפתחים מהר יותר, התבניות מראות את התמונה שלהן מיד, וציר הזמן מתקרב ומתרחק חלק גם עם מאות קליפים. ההכנה של העותקים הקלים לוקחת רק שליש מהמעבד, ועוצרת כשסרטון מתנגן. ואם התמונה עדיין נתקעת, Kontracut מקל על עצמו לבד, ובהגדרות, ב״ניגון ומהירות״, רואים כמה חלק כל מקום באפליקציה. ב־Linux, מסכים מהירים מקבלים את כל התמונות שהם יכולים להראות. מה שלא רואים כבר לא מצויר: קליפים בתלת־ממד, זומים קרובים וטשטוש תנועה מוכנים מהר פי כמה, גם בייצוא. שבע ברכות חדשות, עם רעיון משלהן ושירים של מוזיקאים אמיתיים, הסרטון של השנה החדשה נגמר יפה יותר, והגופן של האפליקציה נמצא עכשיו גם אצלכם בכותרות.",
+  "pub_date": "2026-12-31T23:43:01.897Z",
   "platforms": {
     "linux-x86_64": {
       "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1p0MWJuZEdiV0NEK0p1Qnc2WXV6bzlILy9jcEgzRFVUSDRVWDdMMHpFcXZCSTA3eTRiU3hvWUpGL0JvblhaLzllTXhOWGNaMDNXZDNTNTU3WkIzaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMyOTY5CWZpbGU6S29udHJhY3V0Lm9wZW4uQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjYKek8zcnA5WloxZWlhOUNEV3ErazF5Tkt3RjlYcTNuMWRGZDcvaFhjM2k0RncyQ2xsc1p3VnE3R1VrUFBpYkRFTUdocjBRbEFNSkhSd0lXSkNWOEU4RFE9PQo=",
-      "sha256": "889b67ba3333511cba97f10e705f960e22625a9652c6374bf59f1de6d81fbd31",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2VUKzFNRE9PbWxkU0hWN2ZLUFF2VERhWVRHUGdwTmVRUHlLVU9yM2VCbTlVWFdNY2lFUVBvS1RGc3ZYMjVKZVQ5U2F1d2szeW9ZcGFZRlpWRWYxT3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU5Njk0CWZpbGU6S29udHJhY3V0Lm9wZW4uQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjcKbUxlQ3BXMnRRZFg4VWR1dUhoSXpVS25BMDN3eURCZDRIWU9aSnBheGZQY245VHZNOVR2Y1ptZ2llUjd3cExnSFZsV0MzbklJbUpHdGNzUkN1Vm5VQ2c9PQo=",
+      "sha256": "80b42117842aa260fbab61ce222dd561edb21a9ed5de0f5ea711186bb0c2c634",
       "whole": {
         "version": "0.1.0-beta.2",
         "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/linux/BCUT-0.1.0-beta.2.AppImage",
@@ -69,6 +69,22 @@
           "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.6-889b67ba.step",
           "size": 12607,
           "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU2FKZHkrYU1ObmFNeU9nZC82WTFLdU4zeWJRdVlXV3VtT3FCMkxzbllGQ1RScjlpdGNQeG44VU5vODJHS2x4VEpqMWl1T0V0eDFoUjFKWkp6dmZ4K0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0MDQ0CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNi04ODliNjdiYS5zdGVwCXZlcnNpb246MC4xLjAtYmV0YS42CjBrbzJVeVVlOXBFNmk4TmMxTnAxTXFETVBhUlkzTStRVG84dnVXQUx0OE1XYUtjamg3WnFpWWk2bmNvSnRXWitqRU5QR3JBVFdtWDR6dEVJTWsxNkF3PT0K"
+        },
+        {
+          "from": "889b67ba3333511cba97f10e705f960e22625a9652c6374bf59f1de6d81fbd31",
+          "to": "80b42117842aa260fbab61ce222dd561edb21a9ed5de0f5ea711186bb0c2c634",
+          "version": "0.1.0-beta.7",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.6-to-0.1.0-beta.7-80b42117.step",
+          "size": 8615721,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1d0Wmp0VjJwNEZMejNPNnpyU2xnSk54YnJRM21QVTg1K1dDTFBYbnlqbXoxaWd6cGFjUVNYUHY3dUVKK0picTllWGFEc1BLZnMwL0QyK3N5cHRiTEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzYwNTA2CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNi10by0wLjEuMC1iZXRhLjctODBiNDIxMTcuc3RlcAl2ZXJzaW9uOjAuMS4wLWJldGEuNwo4NkIrTVN0aFhHQ3dVdDVwaUUveEZMdFFxQlZ2NTJneGI1d053SDRiek9mK3M4bitRcTM3TU9aR21aUys4Z2p4RWFZRWkyN05kdzdibk9XSTd6dytCZz09Cg=="
+        },
+        {
+          "from": "b4873fe49bb19e2276b743c1d7051736e4fe614c0756a6dfa00d7385e75f2ec2",
+          "to": "80b42117842aa260fbab61ce222dd561edb21a9ed5de0f5ea711186bb0c2c634",
+          "version": "0.1.0-beta.7",
+          "url": "https://raw.githubusercontent.com/Bcut-app-1/bcut-releases/main/updates/linux/Kontracut-0.1.0-beta.7-80b42117.step",
+          "size": 12801,
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkNVaWVhTlZQU1d3VUlEZXBHaUYvaG5PSSs1UDFmTmgxNWtrSW9sMTJKMkVtajNsRnhwSXFvVUNxbjcwaGxFbXdyT3h1UElDNGVGSTYvTDN1aHg3M2lyaVJpbWdsUlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzYwNTc5CWZpbGU6S29udHJhY3V0LTAuMS4wLWJldGEuNy04MGI0MjExNy5zdGVwCXZlcnNpb246MC4xLjAtYmV0YS43CjFjZWNBOW55Q2NxSDIrVlJjQU1LUXN1N3pRMk1NTFBGcnMxVytxdGI3bjc5b3VrOVNJN2FSdjBGTE5tR01jd1J1MFlDaE5aZjhyc051QytHWlczS0NRPT0K"
         }
       ]
     }
